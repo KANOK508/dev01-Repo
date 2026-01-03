@@ -15,6 +15,7 @@ git push -u origin main
 
 Push an Existing Repo from the command line ..............
 
+
 git remote add origin https://github.com/KANOK508/My-first-repo-with-hero.git
 git branch -M main
 git push -u origin main
@@ -28,9 +29,19 @@ git init
 
 ## so use add .   ( for every time to add something )
 git add .      ( AS we don't use now the __README.md__ file ---from the 1st line -- SO, we REPLACE THE README.md with a dot (.)... HERE.dot means ADD everything....  )
-git commit -m "first commit"
+
+git commit -m "x thing is  commit"
+### every  time we do the add and commit at a time (for added anything new ) 
+
+# set the branch A GOOD PRACTICE .. 
 git branch -M main
+
+# this is for where to send from local to --- where ? 
+#                           website name/username/     repo name . git   e pathabo........................
 git remote add origin https://github.com/KANOK508/My-first-repo-with-hero.git
+
+
+## this is for --you are actually you not a hacker --- That identify the below command.. 
 git push -u origin main
 
 
