@@ -1,0 +1,41 @@
+Create a New repo on the command line ...............
+
+
+================================================================================================================================
+echo "# My-first-repo-with-hero" >> README.md
+git init
+git add README.md
+git commit -m "first commit"
+git branch -M main
+git remote add origin https://github.com/KANOK508/My-first-repo-with-hero.git
+git push -u origin main
+
+
+
+
+Push an Existing Repo from the command line ..............
+
+git remote add origin https://github.com/KANOK508/My-first-repo-with-hero.git
+git branch -M main
+git push -u origin main
+
+==========================================================================================================================start=====
+(--don't use --- >    echo "# My-first-repo-with-hero" >> README.md ---> this line , also the README.md file _now..)
+
+# why git init ? One time for each project or repo to INITIALIZE... (go in the terminal (CTRL+J) and write --- git init)
+# what that do ? Create a hidden git name folder the the Repo folder 
+git init
+
+## so use add .   ( for every time to add something )
+git add .      ( AS we don't use now the __README.md__ file ---from the 1st line -- SO, we REPLACE THE README.md with a dot (.)... HERE.dot means ADD everything....  )
+git commit -m "first commit"
+git branch -M main
+git remote add origin https://github.com/KANOK508/My-first-repo-with-hero.git
+git push -u origin main
+
+
+Push an Existing Repo from the command line ..............
+
+git remote add origin https://github.com/KANOK508/My-first-repo-with-hero.git
+git branch -M main
+git push -u origin main
